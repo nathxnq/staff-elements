@@ -1,0 +1,14 @@
+name: StaffElement
+version: 1.0.0
+main: com.nathan.staffelement.StaffElementPlugin
+api-version: '26.1'
+author: Nathan
+description: Four elemental Mystic Tridents with levels, crafting guides and repairs.
+commands:
+  elements:
+    description: Opens the Staff Element guide.
+    usage: /elements
+permissions:
+  staffelement.admin:
+    description: Allows administrative Staff Element commands.
+    default: op
